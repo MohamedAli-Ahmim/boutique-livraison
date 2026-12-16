@@ -3,7 +3,6 @@ export const FRAIS_STANDARD = 4.9
 export const FRAIS_EXPRESS = 9.9
 
 export function calculerFrais (montantPanier, express = false) {
-  const fraisBase = FRAIS_STANDARD
   if (typeof montantPanier !== 'number' || montantPanier < 0) {
     throw new Error('Montant du panier invalide')
   }
